@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101a20">
+    <meta name="description" content="A quiet, beautiful place to check the time.">
+    <title>Moment — Time, well spent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="scene">
+        <div class="background" aria-hidden="true"></div>
+        <div class="background-overlay" aria-hidden="true"></div>
+        <div class="grain" aria-hidden="true"></div>
+
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Moment home">
+                <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>MOMENT</span>
+            </a>
+
+            <div class="live-indicator">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>LIVE LOCAL TIME</span>
+            </div>
+        </header>
+
+        <section class="clock-section" aria-label="Current local time">
+            <div class="clock-card">
+                <div class="eyebrow">
+                    <span class="eyebrow-line" aria-hidden="true"></span>
+                    <span id="greeting">A MOMENT FOR YOURSELF</span>
+                    <span class="eyebrow-line" aria-hidden="true"></span>
+                </div>
+
+                <h1>Time, <span>well spent.</span></h1>
+                <p class="subtitle">Slow down. Take a breath. Be here now.</p>
+
+                <div class="clock" aria-label="Current time">
+                    <span class="clock-number" id="hours">00</span>
+                    <span class="clock-colon" aria-hidden="true">:</span>
+                    <span class="clock-number" id="minutes">00</span>
+                    <div class="seconds-wrap" id="secondsWrap">
+                        <span class="seconds-divider" aria-hidden="true"></span>
+                        <span class="seconds-number" id="seconds">00</span>
+                    </div>
+                    <span class="period" id="period"></span>
+                </div>
+
+                <div class="date-row">
+                    <span class="date-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="3.5" y="5.5" width="17" height="15" rx="3"></rect>
+                            <path d="M7.5 3.5V7M16.5 3.5V7M3.5 10H20.5"></path>
+                        </svg>
+                    </span>
+                    <span id="date">Loading date...</span>
+                </div>
+
+                <div class="clock-controls">
+                    <div class="format-switch" role="group" aria-label="Clock format">
+                        <button class="format-button active" id="format24" type="button" aria-pressed="true">24H</button>
+                        <button class="format-button" id="format12" type="button" aria-pressed="false">12H</button>
+                    </div>
+
+                    <span class="control-divider" aria-hidden="true"></span>
+
+                    <button class="seconds-toggle" id="secondsToggle" type="button" aria-pressed="true">
+                        <span class="toggle-track" aria-hidden="true"><span class="toggle-thumb"></span></span>
+                        <span>Seconds</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="location">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M20 10C20 15 12 21 12 21S4 15 4 10A8 8 0 1 1 20 10Z"></path>
+                    <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+                <div>
+                    <span class="footer-label">YOUR TIMEZONE</span>
+                    <span class="timezone" id="timezone">Detecting...</span>
+                </div>
+            </div>
+
+            <p class="footer-quote">Every second is a new beginning.</p>
+            <span class="footer-year" id="year">© 2026</span>
+        </footer>
+    </main>
+</body>
+</html>
